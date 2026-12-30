@@ -8,7 +8,7 @@
 "x_hadith":{
 "q":"Are the hadiths in Noor real, authentic, verified? Where do they come from, how many, who picks them",
 "open":"hadith",
-"bn":"জি, নূরের হাদিসগুলো সত্যিকারের হাদিস, কোনোটা বানানো নয়।\nসব নেওয়া HadeethEnc.com থেকে। শুধু সেগুলোই রাখা হয়েছে, যেগুলোকে তারা সহীহ বলেছে।\nলেখা যেমন ছিল তেমনই আছে, একটা শব্দও বদলানো হয়নি। প্রতিটা হাদিসের সাথে কোন কিতাবের, সেটাও লেখা থাকে।\nএখন বারোশোর বেশি হাদিস আছে। নতুন হাদিস যোগ হওয়ার আগে আবার যাচাই হয়, সন্দেহ থাকলে ঢোকে না।\nতবু কোথাও ভুল চোখে পড়লে ডেভেলপারকে জানাবেন।",
+"bn":"জি, নূরের হাদিসগুলো সত্যিকারের হাদিস, কোনোটা বানানো নয়।\nসব নেওয়া HadeethEnc.com থেকে। শুধু সেগুলোই রাখা হয়েছে, যেগুলোকে তারা সহীহ বলেছে।\nলেখা যেমন ছিল তেমনই আছে, একটা শব্দও বদলানো হয়নি। প্রতিটা হাদিসের সাথে কোন কিতাবের, সেটাও লেখা থাকে।\nএখন বারোশোর বেশি হাদিস আছে। নতুন হাদিস যোগ হওয়ার আগে আবার যাচাই হয়, সন্দেহ থাকলে নিজে থেকে যোগ হয় না।\nতবু কোথাও ভুল চোখে পড়লে ডেভেলপারকে জানাবেন।",
 "en":"Yes, the hadiths in Noor are real ones. None of them is made up.\nThey all come from HadeethEnc.com, and only those are kept that it grades as authentic (sahih).\nThe words are left exactly as they are there, and each hadith names the book it is from.\nThere are more than twelve hundred now. A new one is checked before it joins, and one with a doubt is not added by itself.\nIf you still see a mistake, please tell the developer."
 },
 "x_quran":{
