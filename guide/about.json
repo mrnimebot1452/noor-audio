@@ -82,5 +82,23 @@
 "open":"dua",
 "bn":"আমি নিজে থেকে দোয়া লিখি না, যেন একটা হরফও ভুল না হয়।\nদোয়া পেজে বিষয় ধরে সাজানো আছে। যেটা লাগবে খুলুন, সেখানে আরবি, উচ্চারণ, অর্থ আর সূত্র একসাথে পাবেন।",
 "en":"I do not write out duas myself, so that not one letter goes wrong.\nThe Dua page is sorted by subject. Open the one you need: the Arabic, the meaning and the source are together there."
+},
+"x_plankhatm":{
+"q":"They want a plan for finishing, reading or learning the Quran in some time (kind is help, not app)",
+"open":"surah",
+"bn":"সূরা খুঁজব কীভাবে?\nকুরআন পেজের ওপরের ঘরে নাম লিখুন, বাংলা বা ইংরেজি\nবানান একটু ভুল হলেও খুঁজে দেবে, যেমন “yasin”, “সুরা ইয়াছিন”\nআয়াতে যেতে 2:255 এভাবে লিখুন\nকুরআনে যেখানে থেমেছিলাম সেখান থেকে পড়ব কীভাবে?\nকুরআন পেজের ওপরে “যেখানে থেমেছিলেন” চাপুন\nকোনো আয়াত আলাদা করে রাখতে আয়াতের পাশের “সেভ” চিহ্নে চাপ দিন\nসেভ করাগুলো কুরআন পেজের “সেভ করা” ভাগে থাকে",
+"en":"How do I find a surah?\nWrite the name in the box on the Quran page, in Bangla or English\nSmall mistakes are fine, like \"yasin\" or \"yaseen\"\nFor one ayah write 2:255\nHow do I go on where I stopped in the Quran?\nAt the top of the Quran page tap \"Continue reading\"\nTo keep an ayah, tap the \"Save\" sign beside it\nThose are under \"Saved\" on the Quran page"
+},
+"x_plandays":{
+"q":"They want a plan or advice for waking up for Fajr, for alarms, missed prayers or good habits (kind is help, not app)",
+"open":"plans",
+"bn":"সেহরি, নফল নামাজ বা সূরা কাহফের কথা মনে করিয়ে দেবে কীভাবে?\n“ইবাদতের রিমাইন্ডার” পেজ খুলুন\nযেটা লাগবে তার সুইচ চালু করুন\nসময় বদলাতে নামের ওপর চাপ দিন\nআজান বা অ্যালার্ম চালু করব কীভাবে?\n“নামাজের অ্যালার্ম” পেজ খুলুন। প্রথমে সব বন্ধ থাকে\nযে ওয়াক্তে ডাক চান, সেটার পাশের বোতাম চালু করুন\nওয়াক্তের নামে চাপলে সাউন্ড আর কত মিনিট আগে বাজবে, ঠিক করা যায়",
+"en":"How do I get reminders for sehri, nafl prayers or Surah al-Kahf?\nOpen \"Worship reminders\"\nTurn on what you need\nTap one to change its time\nHow do I turn on the alarm?\nOpen \"Prayer alarms\". At first all are off\nTurn on the prayers you want to be called for\nTap a prayer to choose the sound and how many minutes before"
+},
+"x_familymessage":{
+"q":"They want a message written for their family group (kind is help, not app)",
+"open":"family",
+"bn":"পরিবারকে সাথে নেব কীভাবে?\n“পরিবার” পেজে একটা দল খুলুন\nযে কোড পাবেন, সেটা আপনজনদের পাঠিয়ে দিন\nতারা একই পেজে কোডটা বসালেই যোগ হয়ে যাবে\nকে কোন ওয়াক্ত পড়লেন দেখা যাবে, আর মনে করিয়ে দেওয়া যাবে",
+"en":"How do I add my family?\nOn the Family page make a group\nSend the code to your people\nThey enter it on the same page and join\nYou see who prayed, and can remind each other"
 }
 }
