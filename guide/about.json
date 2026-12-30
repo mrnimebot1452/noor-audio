@@ -50,8 +50,8 @@
 "x_data":{
 "q":"Is Noor safe; what happens to my data, location, questions to this guide; is the guide an AI",
 "open":"privacy",
-"bn":"নামাজের সময় আপনার ডিভাইসেই হিসাব হয়, আপনি কোথায় আছেন তা সার্ভারে জমা রাখা হয় না।\nলগইন না করলে আপনার হিসাব শুধু আপনার ডিভাইসেই থাকে। লগইন করলে অ্যাকাউন্টেও রাখা হয়, যেন ফোন বদলালে হারিয়ে না যায়। অন্য কেউ সেটা দেখতে পায় না, শুধু পরিবারের গ্রুপে থাকলে গ্রুপের মানুষ আজকের পড়া নামাজ দেখেন।\nআমি একটা এআই গাইড। আপনার প্রশ্ন এআই সেবার কাছে যায়, কিন্তু সাথে আপনার নাম বা ইমেইল যায় না।\nঅ্যাকাউন্ট আর তথ্য যেকোনো সময় মুছে ফেলা যায়। পুরোটা সহজ কথায় লেখা আছে গোপনীয়তার পেজে।",
-"en":"Prayer times are worked out on your own device, and where you are is not kept on the server.\nIf you do not sign in, your record stays on your device only. If you do, it is also kept in your account, so that a new phone does not lose it. Others cannot see it, except that people in your family group see the prayers you prayed today.\nI am an AI guide. Your question goes to an AI service, but your name and email do not go with it.\nYou can delete your account and data at any time. The privacy page tells it all in plain words."
+"bn":"নামাজের সময় আপনার ডিভাইসেই হিসাব হয়, আপনি কোথায় আছেন তা সার্ভারে জমা রাখা হয় না।\nলগইন না করলে আপনার হিসাব শুধু আপনার ডিভাইসেই থাকে। লগইন করলে অ্যাকাউন্টেও রাখা হয়, যেন ফোন বদলালে হারিয়ে না যায়। অন্য কেউ সেটা দেখতে পায় না, শুধু পরিবারের গ্রুপে থাকলে গ্রুপের মানুষ আজকের পড়া নামাজ দেখেন।\nআমি নূর কম্পাস, একটা এআই। আপনার প্রশ্ন এআই সেবার কাছে যায়, কিন্তু সাথে আপনার নাম বা ইমেইল যায় না।\nঅ্যাকাউন্ট আর তথ্য যেকোনো সময় মুছে ফেলা যায়। পুরোটা সহজ কথায় লেখা আছে গোপনীয়তার পেজে।",
+"en":"Prayer times are worked out on your own device, and where you are is not kept on the server.\nIf you do not sign in, your record stays on your device only. If you do, it is also kept in your account, so that a new phone does not lose it. Others cannot see it, except that people in your family group see the prayers you prayed today.\nI am Noor Compass, an AI. Your question goes to an AI service, but your name and email do not go with it.\nYou can delete your account and data at any time. The privacy page tells it all in plain words."
 },
 "x_devices":{
 "q":"Which devices and languages Noor runs on; iPhone, Mac",
@@ -62,8 +62,8 @@
 "x_me":{
 "q":"Who the guide itself is, its name, is it a human or an AI, who are you",
 "open":"",
-"bn":"আমি নূরের গাইড। মানুষ নই, একটা এআই।\nনূরে কোথায় কী আছে, কোনটা কীভাবে করবেন, আর নূর নিয়ে যেকোনো প্রশ্নে আমি সাহায্য করি।",
-"en":"I am the guide of Noor. I am not a human but an AI.\nI help you find things in Noor, show how they are done and answer questions about Noor."
+"bn":"আমি নূর কম্পাস, নূরের এআই। নূরের ভেতরে পথ দেখানোই আমার কাজ।\nনূরে কোথায় কী আছে, কোনটা কীভাবে করবেন, আর নূর নিয়ে যেকোনো প্রশ্ন আমাকে করতে পারেন।",
+"en":"I am Noor Compass, the AI of Noor. I show you the way around Noor.\nAsk me where something is, how it is done, or anything about Noor itself."
 },
 "x_ai":{
 "q":"Was AI used to make or program Noor",
