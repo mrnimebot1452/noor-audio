@@ -8,7 +8,7 @@
 "x_hadith":{
 "q":"Are the hadiths in Noor real, authentic, verified? Where do they come from, how many, who picks them",
 "open":"hadith",
-"bn":"জি, নূরের হাদিসগুলো সত্যিকারের হাদিস, কোনোটা বানানো নয়।\nসব নেওয়া HadeethEnc.com থেকে। শুধু সেগুলোই রাখা হয়েছে, যেগুলোকে তারা সহীহ বলেছে।\nলেখা যেমন ছিল তেমনই আছে, একটা শব্দও বদলানো হয়নি। প্রতিটা হাদিসের সাথে কোন কিতাবের, সেটাও লেখা থাকে।\nএখন বারোশোর বেশি হাদিস আছে। নতুন হাদিস যোগ হওয়ার আগে আবার যাচাই হয়, সন্দেহ থাকলে নিজে থেকে যোগ হয় না।\nতবু কোথাও ভুল চোখে পড়লে ডেভেলপারকে জানাবেন।",
+"bn":"জি, নূরের হাদিসগুলো সত্যিকারের হাদিস, কোনোটা বানানো নয়।\nসব নেওয়া HadeethEnc.com থেকে। শুধু সেগুলোই রাখা হয়েছে, যেগুলোকে তারা সহীহ বলেছে।\nলেখা যেমন ছিল তেমনই আছে, একটা শব্দও বদলানো হয়নি। প্রতিটা হাদিসের সাথে কোন কিতাবের, সেটাও লেখা থাকে।\nএখন বারোশোর বেশি হাদিস আছে। নতুন হাদিস যোগ হওয়ার আগে আবার যাচাই হয়, সন্দেহ থাকলে নিজে থেকে ঢোকে না।\nতবু কোথাও ভুল চোখে পড়লে ডেভেলপারকে জানাবেন।",
 "en":"Yes, the hadiths in Noor are real ones. None of them is made up.\nThey all come from HadeethEnc.com, and only those are kept that it grades as authentic (sahih).\nThe words are left exactly as they are there, and each hadith names the book it is from.\nThere are more than twelve hundred now. A new one is checked before it joins, and one with a doubt is not added by itself.\nIf you still see a mistake, please tell the developer."
 },
 "x_quran":{
@@ -24,7 +24,7 @@
 "en":"The duas in Noor are from the Quran and the books of hadith.\nEach one shows its surah, or the book and the number of the hadith, so you can look it up yourself.\nThey are read by Muhammad Jumah for OpenDua. Duas from the Quran are heard in the voice of the reciter you chose."
 },
 "x_lessons":{
-"q":"Where the lessons in Noor (prayer, wudu, ghusl, burial, hajj, reading Arabic) come from; did a scholar check them; can they be trusted",
+"q":"Did a scholar (alem) check or approve the lessons in Noor (prayer, wudu, ghusl, burial, hajj, reading Arabic); where they come from; can they be trusted",
 "open":"learn",
 "bn":"নামাজ, গোসল, জানাজা আর হজের পাঠ লেখা হয়েছে হাদিস আর ফিকহের কিতাব দেখে। হানাফির জন্য যেমন নূরুল ইযাহ, শাফেয়ির জন্য মিনহাজুত তালিবীন। সূত্র পাঠের সাথেই দেওয়া আছে।\nযেখানে আলেমদের মত আলাদা, সেখানে সব মত লিখে দেওয়া আছে।\nতবে সত্যি কথাটা হলো, এই পাঠগুলো এখনো কোনো আলেম দেখে দেননি। আরবি পড়ার পাঠও কোনো কারি দেখে দেননি।\nতাই শেখা শুরু করুন এখান থেকে, আর সন্দেহ হলে কাছের আলেম বা ইমামের সাথে মিলিয়ে নিন।",
 "en":"The lessons on prayer, ghusl, janaza and hajj were written from hadiths and books of fiqh, such as Nur al-Idah for Hanafis and Minhaj al-Talibin for Shafi'is. The sources stand with the lessons.\nWhere scholars differ, the different views are written down.\nTo be honest with you: no scholar has reviewed these lessons yet, and no qari has checked the ones on reading Arabic.\nSo begin with them, and if you have a doubt, ask a scholar or imam near you."
@@ -70,5 +70,17 @@
 "open":"contact",
 "bn":"জি, নূর বানাতে এআইয়ের সাহায্য নেওয়া হয়েছে।\nনূরের ভাবনা আবুদারদা নিমের। কী থাকবে আর কেমন হবে, সেটা তিনিই ঠিক করেন, আর নূর চালানও তিনি।\nকুরআন আর হাদিসের লেখা এআইয়ের বানানো নয়, সেগুলো পরিচিত উৎস থেকে নেওয়া।",
 "en":"Yes, AI helped to make Noor.\nThe idea is Abudarda Nime's, who decides what Noor holds and how it should be, and who runs it.\nThe texts of the Quran and the hadiths were not written by AI. They come from known sources."
+},
+"x_findhadith":{
+"q":"They want to be told a hadith, or a hadith on some subject such as patience or parents (kind app, not religion)",
+"open":"hadith",
+"bn":"আমি নিজে থেকে হাদিস লিখি না, যেন একটা শব্দও ভুল না হয়।\nহাদিসের পেজে “সব হাদিস” খুলে বিষয়টা এক শব্দে লিখে খুঁজুন, যেমন ধৈর্য বা মা।\nনূরে সেটা নিয়ে সহীহ হাদিস থাকলে সূত্রসহ সামনে চলে আসবে।",
+"en":"I do not write out hadiths myself, so that not one word goes wrong.\nOpen the hadith page, choose \"All\" and search for the subject in one word, such as patience or mother.\nIf Noor has authentic hadiths about it, they appear with their source."
+},
+"x_finddua":{
+"q":"They want to be told a dua for some moment, such as sleep, travel or illness (kind app, not religion)",
+"open":"dua",
+"bn":"আমি নিজে থেকে দোয়া লিখি না, যেন একটা হরফও ভুল না হয়।\nদোয়া পেজে বিষয় ধরে সাজানো আছে। যেটা লাগবে খুলুন, সেখানে আরবি, উচ্চারণ, অর্থ আর সূত্র একসাথে পাবেন।",
+"en":"I do not write out duas myself, so that not one letter goes wrong.\nThe Dua page is sorted by subject. Open the one you need: the Arabic, the meaning and the source are together there."
 }
 }
