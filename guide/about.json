@@ -100,5 +100,11 @@
 "open":"family",
 "bn":"পরিবারকে সাথে নেব কীভাবে?\n“পরিবার” পেজে একটা দল খুলুন\nযে কোড পাবেন, সেটা আপনজনদের পাঠিয়ে দিন\nতারা একই পেজে কোডটা বসালেই যোগ হয়ে যাবে\nকে কোন ওয়াক্ত পড়লেন দেখা যাবে, আর মনে করিয়ে দেওয়া যাবে",
 "en":"How do I add my family?\nOn the Family page make a group\nSend the code to your people\nThey enter it on the same page and join\nYou see who prayed, and can remind each other"
+},
+"x_pray":{
+"q":"They ask you to pray for them or someone, or tell of an exam, illness or trouble and say “dua koro”, “pray for me” (kind app, not religion)",
+"open":"",
+"bn":"আল্লাহ আপনার জন্য সব সহজ করে দিন!\nআমি এআই, মানুষের মতো দোয়া করতে পারি না, তবে মন থেকে ভালোটাই চাই। চাইলে কমিউনিটিতে একটা পোস্ট দিয়ে সবার কাছে দোয়া চাইতে পারেন। লিখতে সাহায্য লাগলে বলুন।",
+"en":"May Allah make it easy for you!\nI am an AI and cannot pray the way people do, but I wish you all the best. You can ask everyone for their duas with a post in the community. Tell me if you want help writing it."
 }
 }
