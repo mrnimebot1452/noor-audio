@@ -56,8 +56,8 @@
 "x_devices":{
 "q":"Which devices and languages Noor runs on; iPhone, Mac",
 "open":"website",
-"bn":"নূর চলে অ্যান্ড্রয়েড ফোনে আর উইন্ডোজ কম্পিউটারে। iPhone-এ এখনো নেই।\nদুই জায়গায় একই Google অ্যাকাউন্ট দিয়ে লগইন করলে একই হিসাব পাবেন।\nঅ্যাপটা এখন বাংলা আর ইংরেজিতে। তবে আমাকে অন্য ভাষাতেও জিজ্ঞেস করতে পারেন।",
-"en":"Noor runs on Android phones and Windows computers. There is no iPhone version yet.\nSign in with the same Google account on both and you see the same record.\nThe app is in Bangla and English now, but you can ask me in other languages too."
+"bn":"নূর চলে অ্যান্ড্রয়েড ফোনে আর উইন্ডোজ কম্পিউটারে। iPhone-এ এখনো নেই।\nদুই জায়গায় একই Google অ্যাকাউন্ট দিয়ে লগইন করলে একই হিসাব পাবেন।\nঅ্যাপটা নয়টা ভাষায় চলে, সেটিংসের “ভাষা” থেকে বদলানো যায়। আমাকে যেকোনো ভাষায় জিজ্ঞেস করতে পারেন।",
+"en":"Noor runs on Android phones and Windows computers. There is no iPhone version yet.\nSign in with the same Google account on both and you see the same record.\nThe app speaks nine languages, change yours under \"Language\" in the settings. You can ask me in any language."
 },
 "x_me":{
 "q":"Who you, the guide, are: what is your name, tomar nam ki, are you a human, an AI or ChatGPT, who made you, what can you do, what may I ask, which languages do you speak",
