@@ -2,8 +2,8 @@
 "x_noor":{
 "q":"What Noor is; everything about Noor; what it holds",
 "open":"",
-"bn":"নূর একটা ইসলামিক অ্যাপ, নামাজের পাশে সারাদিনের সাথী। ফোন আর কম্পিউটার, দুটোতেই চলে।\nনামাজ: আপনার জায়গার সময়, অ্যালার্ম, আজান, জামাতের সময়, কিবলা আর নিজের নামাজের হিসাব।\nকুরআন: পড়া, শোনা, বাংলা আর ইংরেজি অনুবাদ, মুখস্থ আর খতমের হিসাব।\nহাদিস আর দোয়া: রোজ একটা সহীহ হাদিস, সূত্রসহ দোয়া, তাসবিহ আর আল্লাহর ৯৯ নাম।\nশেখা: নামাজ, ওজু, গোসল, জানাজা, আরবি পড়া, হজ আর উমরাহ, ছোটদের জন্য “ছোটদের নূর”।\nরমজান, দুই ঈদ আর যাকাতের আলাদা পেজ আছে। কমিউনিটি আর পরিবারের গ্রুপও আছে।\nইবাদতের কিছুই প্রিমিয়ামে আটকানো নেই, কোনো বিজ্ঞাপনও নেই।\nহাদিস কোথা থেকে আসে, আপনার তথ্য কোথায় থাকে, কে বানিয়েছেন, যেটা জানতে চান জিজ্ঞেস করুন।",
-"en":"Noor is an Islamic app that stays beside your prayers all day. It runs on phones and on computers.\nPrayer: times for your place, alarms, adhan, jamaat times, Qibla and a record of your prayers.\nQuran: reading, listening, Bangla and English translations, memorising and khatm plans.\nHadith and dua: an authentic hadith every day, duas with their source, tasbih and the 99 names of Allah.\nLearning: prayer, wudu, ghusl, janaza, reading Arabic, hajj and umrah, and a part for children.\nRamadan, the two Eids and zakat have pages of their own. There is a community, and groups for families.\nNothing you need for worship is locked behind Premium, and there are no ads.\nAsk me where the hadiths come from, what happens to your data, who made Noor, or anything else about it."
+"bn":"নূর একটা ইসলামিক অ্যাপ, নামাজের পাশে সারাদিনের সাথী। ফোন আর কম্পিউটার, দুটোতেই চলে।\nনামাজ: আপনার জায়গার সময়, অ্যালার্ম, আজান, জামাতের সময় আর নিজের নামাজের হিসাব।\nকুরআন: পড়া, শোনা, বাংলা আর ইংরেজি অনুবাদ, মুখস্থ আর খতমের হিসাব।\nহাদিস আর দোয়া: রোজ একটা সহীহ হাদিস, সূত্রসহ দোয়া, তাসবিহ আর আল্লাহর ৯৯ নাম।\nশেখা: নামাজ, ওজু, গোসল, জানাজা, আরবি পড়া, হজ আর উমরাহ, ছোটদের জন্য “ছোটদের নূর”।\nরমজান, দুই ঈদ আর যাকাতের আলাদা পেজ আছে। কমিউনিটি আর পরিবারের গ্রুপও আছে।\nইবাদতের কিছুই প্রিমিয়ামে আটকানো নেই, কোনো বিজ্ঞাপনও নেই।\nহাদিস কোথা থেকে আসে, আপনার তথ্য কোথায় থাকে, কে বানিয়েছেন, যেটা জানতে চান জিজ্ঞেস করুন।",
+"en":"Noor is an Islamic app that stays beside your prayers all day. It runs on phones and on computers.\nPrayer: times for your place, alarms, adhan, jamaat times and a record of your prayers.\nQuran: reading, listening, Bangla and English translations, memorising and khatm plans.\nHadith and dua: an authentic hadith every day, duas with their source, tasbih and the 99 names of Allah.\nLearning: prayer, wudu, ghusl, janaza, reading Arabic, hajj and umrah, and a part for children.\nRamadan, the two Eids and zakat have pages of their own. There is a community, and groups for families.\nNothing you need for worship is locked behind Premium, and there are no ads.\nAsk me where the hadiths come from, what happens to your data, who made Noor, or anything else about it."
 },
 "x_hadith":{
 "q":"Are the hadiths in Noor real, authentic, verified? Where do they come from, how many, who picks them",
@@ -101,6 +101,12 @@
 "bn":"পরিবারকে সাথে নেব কীভাবে?\n“পরিবার” পেজে একটা দল খুলুন\nযে কোড পাবেন, সেটা আপনজনদের পাঠিয়ে দিন\nতারা একই পেজে কোডটা বসালেই যোগ হয়ে যাবে\nকে কোন ওয়াক্ত পড়লেন দেখা যাবে, আর মনে করিয়ে দেওয়া যাবে",
 "en":"How do I add my family?\nOn the Family page make a group\nSend the code to your people\nThey enter it on the same page and join\nYou see who prayed, and can remind each other"
 },
+"x_qibla":{
+"q":"Qibla, direction of the Kaaba, compass that shows where to face",
+"open":"mosque",
+"bn":"নূরে এখন কিবলার দিক দেখানোর পেজ নেই।\nকাছের মসজিদে গেলে কাতারের দিক দেখে সহজেই বুঝে নিতে পারবেন। “কাছের মসজিদ” পেজে মসজিদ খুঁজে পাবেন।",
+"en":"Noor has no page for the direction of the Qibla now.\nAt a mosque near you the rows show the direction. The page \"Mosques nearby\" helps you find one."
+},
 "x_pray":{
 "q":"They ask you to pray for them or someone, or tell of an exam, illness or trouble and say “dua koro”, “pray for me” (kind app, not religion)",
 "open":"",
@@ -112,5 +118,11 @@
 "open":"",
 "bn":"একই চ্যাটে আপনার আগের দুইটা কথা মনে রেখে উত্তর দিই।\nপুরোনো চ্যাটগুলো শুধু আপনার ডিভাইসেই থাকে। উপরের চ্যাটের তালিকা থেকে যেকোনোটা খুলে আবার কথা চালিয়ে যেতে পারেন, চাইলে মুছেও দিতে পারেন।",
 "en":"Within a chat I keep your last two questions in mind.\nEarlier chats stay on your device only. Open one from the list of chats and go on with it, or delete it if you like."
+},
+"x_languages":{
+"q":"Which languages Noor has; what is translated; are the translations checked",
+"open":"language",
+"bn":"নূর নয়টা ভাষায় চলে: বাংলা, ইংরেজি, হিন্দি, উর্দু, আরবি, ইন্দোনেশীয়, মালয়, তুর্কি আর ফরাসি।\nবাংলা আর ইংরেজিতে সবকিছু পাবেন। অন্য সাতটা ভাষায় বোতাম, পেজ আর সময় সেই ভাষায়।\nকুরআনের অর্থ, হাদিস, দোয়া আর নামাজ শিক্ষার লেখা ওই সাত ভাষায় ইংরেজিতেই থাকে, যেন অর্থ বদলে না যায়।\nওই সাত ভাষার অনুবাদ নতুন, এখনো ভাষাগুলো যাঁদের নিজের এমন কেউ মিলিয়ে দেখেননি। ভুল চোখে পড়লে জানাবেন।",
+"en":"Noor speaks nine languages: Bangla, English, Hindi, Urdu, Arabic, Indonesian, Malay, Turkish and French.\nEverything is there in Bangla and English. In the other seven the buttons, pages and times are in that language.\nMeanings of the Quran, hadiths, duas and the prayer lessons stay in English there, so that no meaning is changed.\nThe translations into those seven are new and no native speaker has checked them yet. Please tell us when you see a mistake."
 }
 }
