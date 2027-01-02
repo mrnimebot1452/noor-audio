@@ -101,6 +101,18 @@
   "bn": "তাসবিহ আর আজকের আমল কীভাবে গুনব?\nতাসবিহ পেজে পুরো স্ক্রিনের যেখানে খুশি চাপ দিলেই গোনা হয়\n৩৩ বা ১০০ হলে নিজে জানিয়ে দেবে\nআজকের আমলে ছোট ছোট ভালো কাজে টিক দিন, চাইলে নিজেরটাও যোগ করুন",
   "en": "How do tasbih and good deeds work?\nOn the Tasbih page tap anywhere to count\nIt tells you at 33 or 100\nUnder Good deeds tick small deeds, or add your own"
  },
+ "zikr": {
+  "q": "Which dhikr do I say after a prayer or before sleep?",
+  "k": "dhikr zikr morning evening sleep after prayer",
+  "bn": "নামাজের পরে বা ঘুমের আগে কী যিকির করব?\n“ধাপে ধাপে যিকির” পেজ খুলুন\nনামাজের পরে, সকাল, সন্ধ্যা আর ঘুমানোর আগে, যেটা চান বেছে নিন\nপ্রতিবার পড়ে পর্দায় চাপ দিন, শেষ হলে নিজেই পরেরটা আসবে\nহোমের ছোট কার্ডটা না চাইলে একই পেজ থেকে বন্ধ করুন",
+  "en": "Which dhikr do I say after a prayer or before sleep?\nOpen \"Dhikr, step by step\"\nChoose after the prayer, morning, evening or before sleep\nTap the screen each time; the next one comes by itself\nThe small card on Home can be turned off on the same page"
+ },
+ "friday": {
+  "q": "Where is everything for Jumu'ah?",
+  "k": "friday jumuah kahf salawat khutbah",
+  "bn": "জুমার দিনের সব কিছু কোথায়?\n“জুমার দিন” পেজ খুলুন\nপ্রস্তুতির কাজগুলো করা হলে টিক দিন\nসূরা কাহফ যেখানে থামবেন, পরে সেখান থেকেই খুলবে\nগোল বোতামে চাপ দিয়ে দরুদ গুনুন",
+  "en": "Where is everything for Jumu'ah?\nOpen \"The day of Jumu'ah\"\nTick what you have done to get ready\nSurah al-Kahf opens again where you stopped\nCount your salawat with the round button"
+ },
  "eid": {
   "q": "How do I wake up for the Eid jamaat?",
   "k": "eid jamaat alarm takbir",
