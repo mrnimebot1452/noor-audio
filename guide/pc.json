@@ -312,22 +312,22 @@
   "en": "What are the keyboard shortcuts?\nF1 shows the list of all shortcuts\nCtrl K searches everything, Ctrl B collapses the menu\nEsc goes back"
  },
  "update": {
-  "q": "How do I update Noor?",
+  "q": "How do I update NoorGhor?",
   "k": "update version install download",
-  "bn": "নূর আপডেট করব কীভাবে?\nনতুন আপডেট এলে নূর নিজেই জানায়, “ডাউনলোড” চাপলেই হলো\nনিজে দেখতে চাইলে “অ্যাপ সম্পর্কে” পেজে “নতুন আপডেট আছে কি না দেখুন” চাপুন\nনামার সময় মিনিমাইজ করে অ্যাপ চালানো যায়, হিসাব আর সেটিংস সব আগের মতো থাকে",
-  "en": "How do I update Noor?\nNoor tells you when there is an update. Tap to download it\nTo look yourself, open \"About the app\" and tap \"Check for an update\"\nYou can minimise the download and go on. Your record and settings stay as they are"
+  "bn": "নূরঘর আপডেট করব কীভাবে?\nনতুন আপডেট এলে নূর নিজেই জানায়, “ডাউনলোড” চাপলেই হলো\nনিজে দেখতে চাইলে “অ্যাপ সম্পর্কে” পেজে “নতুন আপডেট আছে কি না দেখুন” চাপুন\nনামার সময় মিনিমাইজ করে অ্যাপ চালানো যায়, হিসাব আর সেটিংস সব আগের মতো থাকে",
+  "en": "How do I update NoorGhor?\nNoor tells you when there is an update. Tap to download it\nTo look yourself, open \"About the app\" and tap \"Check for an update\"\nYou can minimise the download and go on. Your record and settings stay as they are"
  },
  "invite": {
-  "q": "How do I share Noor with others?",
+  "q": "How do I share NoorGhor with others?",
   "k": "share link invite friend download",
-  "bn": "নূর অন্যকে পাঠাব কীভাবে?\n“নূর শেয়ার করুন” পেজ খুলুন\nশেয়ার চাপুন, বা “শুধু লিংক কপি করুন” চেপে যেখানে খুশি পেস্ট করুন",
-  "en": "How do I share Noor with others?\nOpen \"Share Noor\"\nTap share, or \"Copy only the link\" and paste it anywhere"
+  "bn": "নূরঘর অন্যকে পাঠাব কীভাবে?\n“নূরঘর শেয়ার করুন” পেজ খুলুন\nশেয়ার চাপুন, বা “শুধু লিংক কপি করুন” চেপে যেখানে খুশি পেস্ট করুন",
+  "en": "How do I share NoorGhor with others?\nOpen \"Share NoorGhor\"\nTap share, or \"Copy only the link\" and paste it anywhere"
  },
  "website": {
-  "q": "Where is the website of Noor, and how do I get Noor on another device?",
+  "q": "Where is the website of NoorGhor, and how do I get NoorGhor on another device?",
   "k": "website download pc computer phone windows android install",
-  "bn": "নূরের ওয়েবসাইট কোথায়, অন্য ডিভাইসে নূর নামাব কীভাবে?\n“অ্যাপ সম্পর্কে” পেজ খুলুন\n“নূরের ওয়েবসাইট” চাপুন, ব্রাউজারে খুলবে\nসেখান থেকে অ্যান্ড্রয়েড ফোন আর উইন্ডোজ পিসি, দুটোর নূরই নামানো যায়",
-  "en": "Where is the website of Noor, and how do I get Noor on another device?\nOpen \"About\"\nTap \"The website of Noor\". It opens in the browser\nThere you can download Noor for Android phones and for Windows PCs"
+  "bn": "নূরঘরের ওয়েবসাইট কোথায়, অন্য ডিভাইসে নূরঘর নামাব কীভাবে?\n“অ্যাপ সম্পর্কে” পেজ খুলুন\n“নূরঘরের ওয়েবসাইট” চাপুন, ব্রাউজারে খুলবে\nসেখান থেকে অ্যান্ড্রয়েড ফোন আর উইন্ডোজ পিসি, দুটোর নূরঘরই নামানো যায়",
+  "en": "Where is the website of NoorGhor, and how do I get NoorGhor on another device?\nOpen \"About\"\nTap \"The website of NoorGhor\". It opens in the browser\nThere you can download NoorGhor for Android phones and for Windows PCs"
  },
  "jamaat": {
   "q": "How do I set the adhan and jamaat times myself?",
